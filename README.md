@@ -1,4 +1,4 @@
-# Parsers-and-hurricanes
+# Parsers
 Exploring parsers.
 
-Just exploring parsers logic in C#.
+Using ANTLR4 to build simple parsers in C#
